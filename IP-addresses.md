@@ -1,0 +1,14 @@
+## Bytemark
+
+punk.recoil.org 46.43.42.133
+monk.recoil.org 46.43.42.132
+
+decks.openmirage.org   46.43.42.134
+anil2.recoil.org       46.43.42.135
+
+our total range:
+
+    46.43.42.128 - 46.43.42.255
+    netmask 255.255.255.128
+    broadcast 46.43.42.255
+    gateway 46.43.42.129
