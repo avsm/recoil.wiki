@@ -5,6 +5,7 @@ monk.recoil.org 46.43.42.132
 
 decks.openmirage.org   46.43.42.134
 anil2.recoil.org       46.43.42.135
+www2.recoil.org        46.43.42.136
 
 our total range:
 
