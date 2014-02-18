@@ -7,6 +7,7 @@
     anil2.recoil.org       46.43.42.135
     www2.recoil.org        46.43.42.136
     mort.io                46.43.42.137
+    ns1.irmin.io           46.43.42.138
 
 our total range:
 
