@@ -7,7 +7,8 @@
     anil2.recoil.org       46.43.42.135
     www2.recoil.org        46.43.42.136
     mort.io                46.43.42.137
-    ns1.irmin.io           46.43.42.138
+    uni-ns1.recoil.org     46.43.42.138  ; name server on punk for unikernels
+    uni-ns2.recoil.org     46.43.42.139  ; name server on monk for unikernels
 
 our total range:
 
