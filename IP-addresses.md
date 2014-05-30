@@ -10,6 +10,7 @@
     uni-ns1.recoil.org     46.43.42.138  ; name server on punk for unikernels
     uni-ns2.recoil.org     46.43.42.139  ; name server on monk for unikernels
     talex5.recoil.org      46.43.42.140
+    jon-test.recoil.org    46.43.42.141
 
 our total range:
 
