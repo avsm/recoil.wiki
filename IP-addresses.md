@@ -12,6 +12,7 @@
     talex5.recoil.org      46.43.42.140
     jon-test.recoil.org    46.43.42.141
     tutorial.openmirage.org   46.43.42.142
+    cowboy.signpost.io     46.43.42.143
 
 
 our total range:
