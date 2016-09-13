@@ -23,3 +23,10 @@ our total range:
     netmask 255.255.255.128
     broadcast 46.43.42.255
     gateway 46.43.42.129
+
+our new range is 46.43.42.128/28
+
+    46.43.42.132 - 46.43.42.142
+    netmask 255.255.255.240
+    broadcast 46.43.42.143
+    gateway 46.43.42.129
