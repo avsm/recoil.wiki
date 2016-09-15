@@ -9,8 +9,8 @@
     mort.io                46.43.42.137
     uni-ns1.recoil.org     46.43.42.138  ; name server on punk for unikernels
     uni-ns2.recoil.org     46.43.42.139  ; name server on monk for unikernels
-    talex5.recoil.org      46.43.42.140
-    jon-test.recoil.org    46.43.42.141
+    <free>                 46.43.42.140
+    <free>                 46.43.42.141
     tutorial.openmirage.org   46.43.42.142
 
 our total range:
